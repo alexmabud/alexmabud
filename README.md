@@ -1,13 +1,13 @@
 # Olá, eu sou o Alex Abud 👋
 
-**AI Engineer** (RAG · AI Agents · Automation) e **Python Developer**, à frente da **Abud Axis Soluções em Tecnologia** · [📂 Ver portfólio](https://github.com/alexmabud/abud-axis-portfolio)
+**AI Engineer** (RAG · AI Agents · Automation) e **Python Developer**, à frente da **Abud Axis Soluções em Tecnologia** · [📂 Ver portfólio](https://github.com/Abud-Axis/abud-axis-portfolio)
 
 ## 🚀 Projetos em destaque
 
-### [Argus AI](https://github.com/alexmabud/abud-axis-portfolio/tree/main/argus-portfolio)
+### [Argus AI](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/argus-portfolio)
 Plataforma de inteligência operacional para equipes de campo, com busca semântica, reconhecimento facial e análise geoespacial. Mais de 30 usuários ativos e 1.000 registros.
 
-### [FlowDash](https://github.com/alexmabud/abud-axis-portfolio/tree/main/FlowDash)
+### [FlowDash](https://github.com/Abud-Axis/abud-axis-portfolio/tree/main/FlowDash)
 Automação financeira para varejo. Reduziu em 83% o tempo de fechamento de caixa e eliminou cerca de 25 horas de trabalho manual por mês.
 
 ## 🛠️ Stack
